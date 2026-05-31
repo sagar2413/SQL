@@ -6,7 +6,7 @@ Pre-requisites skills to become data analyst:
     - POWER BI
     - Python
     - Pandas
-
+    - DAX
 
 
 # Source code control using git commands
